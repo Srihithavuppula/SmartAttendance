@@ -1,0 +1,5 @@
+dataset/
+trainer/
+attendance/
+__pycache__/
+*.pyc
